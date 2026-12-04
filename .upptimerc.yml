@@ -14,6 +14,49 @@ status-website:
   logoUrl: https://krotri.com/assets/mark.svg
   favicon: https://krotri.com/assets/mark-32.png
   name: Krotri Status
+  # Krotri Heather theme (krotri.com palette): light by default, dark when the
+  # visitor's system prefers it. System fonts only; no external requests.
+  theme: light
+  metaTags:
+    - name: color-scheme
+      content: light dark
+  css: |
+    :root {
+      --body-background-color: #f3f4f7; --body-text-color: #1b1e2b;
+      --card-background-color: #ffffff; --card-border-color: #c8cbd6;
+      --nav-background-color: #ffffff; --nav-border-bottom-color: #c8cbd6;
+      --nav-current-border-bottom-color: #5b4482;
+      --up-border-left-color: #2e7d4f; --degraded-border-left-color: #8a5a00;
+      --down-border-left-color: #b3261e; --down-background-color: #f9dedc;
+      --tag-color: #ffffff; --tag-up-background-color: #2e7d4f;
+      --tag-degraded-background-color: #8a5a00; --tag-down-background-color: #b3261e;
+      --change-background-color: #8a5a00;
+      --error-button-border-color: #5b4482; --error-button-background-color: #5b4482; --error-button-color: #ffffff;
+      --submit-button-border-color: #5b4482; --submit-button-background-color: #5b4482; --submit-button-color: #ffffff;
+      --graph-opacity: 1; --graph-filter: none;
+      --krotri-ink: #4c5061; --krotri-accent: #5b4482;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --body-background-color: #1e212b; --body-text-color: #eff1f7;
+        --card-background-color: #282c38; --card-border-color: #43485c;
+        --nav-background-color: #282c38; --nav-border-bottom-color: #43485c;
+        --nav-current-border-bottom-color: #baa6e3;
+        --up-border-left-color: #6fcf97; --degraded-border-left-color: #f2c14e;
+        --down-border-left-color: #f28b82; --down-background-color: #4a2326;
+        --tag-color: #1e212b; --tag-up-background-color: #6fcf97;
+        --tag-degraded-background-color: #f2c14e; --tag-down-background-color: #f28b82;
+        --change-background-color: #f2c14e;
+        --error-button-border-color: #baa6e3; --error-button-background-color: #baa6e3; --error-button-color: #1e212b;
+        --submit-button-border-color: #baa6e3; --submit-button-background-color: #baa6e3; --submit-button-color: #1e212b;
+        --graph-opacity: 0.9; --graph-filter: none;
+        --krotri-ink: #bcc1d4; --krotri-accent: #baa6e3;
+      }
+    }
+    body { font-family: "Fira Sans", system-ui, -apple-system, "Segoe UI", sans-serif; }
+    a { color: var(--krotri-accent); }
+    p, li, small, time { color: var(--krotri-ink); }
+    h1, h2, h3, h4, strong { color: var(--body-text-color); }
   introTitle: "**Krotri** service status"
   introMessage: Live availability for Krotri, checked every few minutes from outside our own servers. Incidents and maintenance notes appear here as they happen.
   navbar:
