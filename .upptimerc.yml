@@ -33,7 +33,7 @@ status-website:
       --change-background-color: #8a5a00;
       --error-button-border-color: #5b4482; --error-button-background-color: #5b4482; --error-button-color: #ffffff;
       --submit-button-border-color: #5b4482; --submit-button-background-color: #5b4482; --submit-button-color: #ffffff;
-      --graph-opacity: 1; --graph-filter: none;
+      --graph-opacity: 1; --graph-filter: hue-rotate(95deg) saturate(0.7);
       --krotri-ink: #4c5061; --krotri-accent: #5b4482;
     }
     @media (prefers-color-scheme: dark) {
@@ -49,7 +49,7 @@ status-website:
         --change-background-color: #f2c14e;
         --error-button-border-color: #baa6e3; --error-button-background-color: #baa6e3; --error-button-color: #1e212b;
         --submit-button-border-color: #baa6e3; --submit-button-background-color: #baa6e3; --submit-button-color: #1e212b;
-        --graph-opacity: 0.9; --graph-filter: none;
+        --graph-opacity: 0.9; --graph-filter: hue-rotate(95deg) saturate(0.8);
         --krotri-ink: #bcc1d4; --krotri-accent: #baa6e3;
       }
     }
