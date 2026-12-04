@@ -57,6 +57,10 @@ status-website:
     a { color: var(--krotri-accent); }
     p, li, small, time { color: var(--krotri-ink); }
     h1, h2, h3, h4, strong { color: var(--body-text-color); }
+    @media (max-width: 520px) {
+      nav .logo div { display: none; }
+      nav ul a { padding-left: 0.75rem !important; padding-right: 0.75rem !important; }
+    }
   introTitle: "**Krotri** service status"
   introMessage: Live availability for Krotri, checked every few minutes from outside our own servers. Incidents and maintenance notes appear here as they happen.
   navbar:
