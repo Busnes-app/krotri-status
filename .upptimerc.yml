@@ -4,10 +4,12 @@ repo: krotri-status
 
 # Public endpoints only. The hosted apps (Mail, Drive, Notes, Calendar, Chat, Vault,
 # Account, Billing on *.krotri.app) are added at the production cutover. Until then
-# they don't serve customers and would only show as down.
+# they don't serve customers and would only show as down. Always set `icon` on each
+# site so Upptime does not fall back to third-party DuckDuckGo favicon URLs.
 sites:
   - name: Website
     url: https://krotri.com/
+    icon: https://krotri.com/assets/mark-32.png
 
 status-website:
   cname: status.krotri.com
