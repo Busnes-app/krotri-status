@@ -70,3 +70,11 @@ status-website:
       href: /
     - title: Krotri
       href: https://krotri.com/
+
+# Footer (owner, 21 Dec 2026): every Krotri surface ends with EULA · Privacy Policy
+# (ky-ui brand-krotri.json `legal`), then ky-ui `strings.operatorLine` with its
+# non-breaking space, and no copyright line. Upptime's status page renders
+# `i18n.footer` as Markdown in place of its stock "powered by Upptime" footer
+# (upptime/status-page src/routes/_layout.svelte); the blank line becomes a <br />.
+i18n:
+  footer: "[EULA](https://krotri.com/eula.html) · [Privacy Policy](https://krotri.com/privacy.html)\n\nKrotri, built on Ky\u00A0Technologies."
