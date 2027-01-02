@@ -2,13 +2,33 @@
 owner: Busnes-app
 repo: krotri-status
 
-# Public endpoints only. The hosted apps (Mail, Drive, Notes, Calendar, Chat, Vault,
-# Account, Billing on *.krotri.app) are added at the production cutover. Until then
-# they don't serve customers and would only show as down. Always set `icon` on each
-# site so Upptime does not fall back to third-party DuckDuckGo favicon URLs.
+# Public endpoints only (launch apps on *.krotri.app; Calendar is added when its
+# hosted E2EE client ships). Always set `icon` on each site so Upptime does not
+# fall back to third-party DuckDuckGo favicon URLs.
 sites:
   - name: Website
     url: https://krotri.com/
+    icon: https://krotri.com/assets/mark-32.png
+  - name: Account
+    url: https://id.krotri.app/readyz
+    icon: https://krotri.com/assets/mark-32.png
+  - name: Mail
+    url: https://mail.krotri.app/readyz
+    icon: https://krotri.com/assets/icons/mail.svg
+  - name: Drive
+    url: https://drive.krotri.app/readyz
+    icon: https://krotri.com/assets/icons/drive.svg
+  - name: Notes
+    url: https://notes.krotri.app/readyz
+    icon: https://krotri.com/assets/icons/notes.svg
+  - name: Chat
+    url: https://chat.krotri.app/api/settings
+    icon: https://krotri.com/assets/icons/messages.svg
+  - name: Vault
+    url: https://vault.krotri.app/alive
+    icon: https://krotri.com/assets/icons/vault.svg
+  - name: Billing
+    url: https://billing.krotri.app/healthz
     icon: https://krotri.com/assets/mark-32.png
 
 status-website:
